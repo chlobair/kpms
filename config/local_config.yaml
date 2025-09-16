@@ -1,0 +1,38 @@
+# Local Development Configuration
+local:
+  data_root: "/Volumes/lluo/Chloe/python/forgBehCodes/kpms/kpms/data"
+  output_root: "/Volumes/lluo/Chloe/python/forgBehCodes/kpms/kpms/outputs"
+  model_root: "/Volumes/lluo/Chloe/python/forgBehCodes/kpms/kpms/models"
+  
+# Oak Server Configuration
+oak:
+  server: "your_oak_server.stanford.edu"  # Replace with your Oak server
+  username: "your_username"  # Replace with your username
+  data_path: "/path/to/your/data"  # Replace with your Oak data path
+  mount_point: "/Volumes/oak"  # Local mount point
+  
+# Key Point Motion Sequencing Parameters
+kpms:
+  # Video processing
+  video:
+    fps: 30
+    resolution: [1920, 1080]
+    codec: "mp4v"
+    
+  # Key point detection
+  keypoints:
+    model: "mediapipe"  # or "openpose"
+    confidence_threshold: 0.5
+    max_people: 1
+    
+  # Motion analysis
+  motion:
+    smoothing_window: 5
+    velocity_threshold: 0.1
+    acceleration_threshold: 0.05
+    
+  # Sequencing parameters
+  sequence:
+    window_size: 30  # frames
+    overlap: 0.5
+    min_sequence_length: 10

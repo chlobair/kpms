@@ -1,0 +1,28 @@
+# Stanford Sherlock Cluster Configuration
+cluster:
+  name: "sherlock"
+  login_node: "login.sherlock.stanford.edu"
+  partition: "normal"  # or "gpu" for GPU jobs
+  time_limit: "24:00:00"  # 24 hours
+  memory: "32G"
+  cpus: 8
+  gpus: 1  # if using GPU partition
+  
+# Job submission settings
+slurm:
+  account: "your_account_name"  # Replace with your Stanford account
+  email: "your_email@stanford.edu"  # Replace with your email
+  job_name: "kpms_job"
+  
+# Environment setup
+environment:
+  conda_env: "kpms_env"
+  python_version: "3.9"
+  cuda_version: "11.8"  # if using GPU
+  
+# Paths on Sherlock
+paths:
+  home: "/home/users/your_username"  # Replace with your username
+  scratch: "/scratch/users/your_username"
+  group: "/home/groups/your_group"  # Replace with your group
+  oak: "/oak/stanford/groups/your_group/your_username"  # Replace with your Oak path
